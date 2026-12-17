@@ -1,0 +1,12 @@
+$kind: http-request
+description: ""
+url: https://reqres.in/api/users/2
+method: PUT
+body:
+  type: json
+  content: |-
+    {
+      "name": "Alex",
+      "job": "QA Automation Engineer"
+    }
+order: 3000
